@@ -894,3 +894,6 @@ https://doi.org/10.18637/jss.v012.i06
 Cai, F., Chen, J., Chen, T., Zhang, B. & Fan, W. Mining significant local spatial
 association rules for multi-category point data. *Heliyon* **10**, e25047 (2024).
 https://doi.org/10.1016/j.heliyon.2024.e25047
+
+## Citation
+Yang, Z., Shamsutdinova, D., Keung, E., Shang, L. *MANGO: Mapping Multi-cell-type Multi-scale Spatial Relationships in Spatially Resolved Omics.* (2026). [bioRxiv](https://www.biorxiv.org/content/10.64898/2026.12.03.771101v1)
